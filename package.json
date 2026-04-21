@@ -1,0 +1,12 @@
+{
+  "name": "@local-skills/yandex-mail",
+  "version": "1.0.0",
+  "description": "OpenClaw skill wrapper for Yandex Mail over SMTP and IMAP",
+  "type": "module",
+  "main": "index.js",
+  "files": [
+    "."
+  ],
+  "license": "MIT",
+  "author": "Local"
+}
